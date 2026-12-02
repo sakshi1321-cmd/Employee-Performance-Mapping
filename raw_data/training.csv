@@ -1,0 +1,1162 @@
+TRAINING_ID,EMP_ID,COURSE,HOURS,COMPLETION_DATE,ASSESSMENT_SCORE
+T0001,E002,Advanced SQL,16,2025-04-18,78
+T0002,E002,Statistics for Data Science,30,2026-02-11,63
+T0003,E003,Advanced SQL,16,2023-07-01,87
+T0004,E005,Cloud Data Engineering (AWS),32,2023-08-16,61
+T0005,E005,NLP in Practice,36,2020-07-28,77
+T0006,E005,Advanced SQL,16,2022-12-20,75
+T0007,E006,Power BI Dashboards,24,2025-06-20,83
+T0008,E006,Deep Learning Fundamentals,48,2025-04-01,47
+T0009,E006,Deep Learning Fundamentals,48,2025-04-01,89
+T0010,E006,Machine Learning with Python,40,2026-10-10,65
+T0011,E006,Cloud Data Engineering (AWS),32,2026-01-09,52
+T0012,E007,Machine Learning with Python,40,2024-03-15,83
+T0013,E007,Advanced SQL,16,2023-10-08,80
+T0014,E007,Machine Learning with Python,40,2022-12-17,84
+T0015,E008,Statistics for Data Science,30,2024-10-27,80
+T0016,E008,Advanced SQL,16,2025-07-09,96
+T0017,E009,Statistics for Data Science,30,2026-06-08,83
+T0018,E009,NLP in Practice,36,2026-11-03,85
+T0019,E010,Power BI Dashboards,24,2024-02-28,83
+T0020,E010,Statistics for Data Science,30,2026-05-14,83
+T0021,E011,Data Storytelling,12,2025-06-04,86
+T0022,E011,Statistics for Data Science,30,2024-02-04,63
+T0023,E011,Statistics for Data Science,30,2025-08-18,86
+T0024,E013,Cloud Data Engineering (AWS),32,2024-08-02,79
+T0025,E013,Cloud Data Engineering (AWS),32,2021-11-02,82
+T0026,E013,Deep Learning Fundamentals,48,2019-08-18,77
+T0027,E015,NLP in Practice,36,2024-03-30,76
+T0028,E015,Advanced SQL,16,2025-01-11,64
+T0029,E015,NLP in Practice,36,2025-04-25,63
+T0030,E016,Data Storytelling,12,2025-02-15,73
+T0031,E017,Leadership Essentials,20,2022-07-13,74
+T0032,E017,Advanced SQL,16,2024-02-24,83
+T0033,E018,Statistics for Data Science,30,2025-07-09,83
+T0034,E020,NLP in Practice,36,2024-03-21,81
+T0035,E020,Machine Learning with Python,40,2020-03-08,72
+T0036,E020,Leadership Essentials,20,2023-05-27,82
+T0037,E022,NLP in Practice,36,2026-01-30,79
+T0038,E022,Machine Learning with Python,40,2026-01-09,78
+T0039,E024,Data Storytelling,12,2026-03-04,90
+T0040,E025,Power BI Dashboards,24,2025-10-13,86
+T0041,E025,Power BI Dashboards,24,2024-06-05,67
+T0042,E025,Data Storytelling,12,2023-09-23,69
+T0043,E025,Deep Learning Fundamentals,48,2026-01-02,98
+T0044,E027,Power BI Dashboards,24,2026-05-08,92
+T0045,E027,Power BI Dashboards,24,2026-06-06,70
+T0046,E027,Power BI Dashboards,24,2025-12-16,80
+T0047,E028,Machine Learning with Python,40,2026-01-10,97
+T0048,E029,Statistics for Data Science,30,2026-05-19,64
+T0049,E029,Cloud Data Engineering (AWS),32,2026-03-17,88
+T0050,E030,Leadership Essentials,20,2026-11-05,77
+T0051,E030,Advanced SQL,16,2026-02-16,65
+T0052,E032,Data Storytelling,12,2024-04-24,82
+T0053,E032,Advanced SQL,16,2026-02-13,61
+T0054,E033,NLP in Practice,36,2026-01-23,96
+T0055,E034,Deep Learning Fundamentals,48,2023-05-16,86
+T0056,E035,Data Storytelling,12,2025-01-26,78
+T0057,E036,Leadership Essentials,20,2026-04-21,75
+T0058,E037,Statistics for Data Science,30,2025-06-29,85
+T0059,E037,Cloud Data Engineering (AWS),32,2026-07-03,63
+T0060,E038,Data Storytelling,12,2024-06-04,67
+T0061,E039,Advanced SQL,16,2026-06-11,74
+T0062,E040,Data Storytelling,12,2025-10-03,88
+T0063,E041,Advanced SQL,16,2026-03-06,84
+T0064,E041,Machine Learning with Python,40,2026-05-26,70
+T0065,E042,Machine Learning with Python,40,2026-04-02,84
+T0066,E043,Statistics for Data Science,30,2025-07-11,88
+T0067,E043,Deep Learning Fundamentals,48,2026-04-03,88
+T0068,E043,NLP in Practice,36,2025-03-07,56
+T0069,E043,Cloud Data Engineering (AWS),32,2026-11-19,70
+T0070,E045,Power BI Dashboards,24,2025-12-05,65
+T0071,E046,Leadership Essentials,20,2026-03-05,87
+T0072,E046,Advanced SQL,16,2026-05-02,81
+T0073,E047,Data Storytelling,12,2024-08-02,71
+T0074,E047,Advanced SQL,16,2021-08-12,77
+T0075,E047,Deep Learning Fundamentals,48,2026-04-25,89
+T0076,E047,NLP in Practice,36,2025-03-16,79
+T0077,E048,Power BI Dashboards,24,2025-01-16,75
+T0078,E048,Deep Learning Fundamentals,48,2026-11-21,78
+T0079,E049,Power BI Dashboards,24,2025-07-25,85
+T0080,E051,Power BI Dashboards,24,2025-07-16,69
+T0081,E052,Statistics for Data Science,30,2026-01-31,75
+T0082,E052,Power BI Dashboards,24,2026-02-26,77
+T0083,E052,Deep Learning Fundamentals,48,2026-09-06,90
+T0084,E053,Statistics for Data Science,30,2025-12-07,70
+T0085,E054,Power BI Dashboards,24,2024-08-22,83
+T0086,E055,Power BI Dashboards,24,2025-07-02,67
+T0087,E056,Data Storytelling,12,2026-02-21,90
+T0088,E057,Machine Learning with Python,40,2026-02-18,74
+T0089,E058,Statistics for Data Science,30,2025-10-20,76
+T0090,E058,Machine Learning with Python,40,2025-07-27,66
+T0091,E058,Statistics for Data Science,30,2026-02-16,88
+T0092,E059,Machine Learning with Python,40,2025-04-14,81
+T0093,E059,Leadership Essentials,20,2024-11-05,55
+T0094,E059,Leadership Essentials,20,2026-05-19,64
+T0095,E060,Power BI Dashboards,24,2026-01-16,100
+T0096,E060,Cloud Data Engineering (AWS),32,2026-02-13,79
+T0097,E060,NLP in Practice,36,2025-12-19,60
+T0098,E061,Advanced SQL,16,2022-09-21,62
+T0099,E061,Cloud Data Engineering (AWS),32,2022-12-06,95
+T0100,E061,Deep Learning Fundamentals,48,2025-10-06,72
+T0101,E061,Cloud Data Engineering (AWS),32,2025-12-24,91
+T0102,E063,Leadership Essentials,20,2026-05-16,76
+T0103,E064,Deep Learning Fundamentals,48,2026-07-05,88
+T0104,E064,Advanced SQL,16,2026-07-22,100
+T0105,E065,Statistics for Data Science,30,2025-06-09,80
+T0106,E065,Statistics for Data Science,30,2026-11-14,79
+T0107,E065,Statistics for Data Science,30,2026-10-27,74
+T0108,E066,Data Storytelling,12,2026-05-10,70
+T0109,E066,Power BI Dashboards,24,2026-03-02,70
+T0110,E067,Leadership Essentials,20,2025-08-24,67
+T0111,E067,Leadership Essentials,20,2026-09-17,88
+T0112,E068,NLP in Practice,36,2026-07-01,61
+T0113,E069,NLP in Practice,36,2023-11-02,90
+T0114,E070,Deep Learning Fundamentals,48,2026-03-11,66
+T0115,E070,Machine Learning with Python,40,2025-10-16,82
+T0116,E071,NLP in Practice,36,2026-08-29,80
+T0117,E072,Cloud Data Engineering (AWS),32,2026-09-10,79
+T0118,E072,Data Storytelling,12,2024-11-13,76
+T0119,E073,Power BI Dashboards,24,2026-05-25,70
+T0120,E074,Machine Learning with Python,40,2026-07-01,90
+T0121,E074,Deep Learning Fundamentals,48,2026-04-30,76
+T0122,E074,Deep Learning Fundamentals,48,2026-08-09,68
+T0123,E076,Data Storytelling,12,2025-04-21,73
+T0124,E076,Machine Learning with Python,40,2025-12-22,73
+T0125,E077,NLP in Practice,36,2026-08-29,77
+T0126,E078,Advanced SQL,16,2026-04-19,88
+T0127,E081,Statistics for Data Science,30,2025-06-10,73
+T0128,E082,Machine Learning with Python,40,2025-04-23,66
+T0129,E083,Cloud Data Engineering (AWS),32,2026-05-27,74
+T0130,E083,Leadership Essentials,20,2024-08-05,73
+T0131,E083,Cloud Data Engineering (AWS),32,2025-07-24,57
+T0132,E084,Statistics for Data Science,30,2024-09-11,69
+T0133,E084,Deep Learning Fundamentals,48,2023-07-15,88
+T0134,E084,Leadership Essentials,20,2025-06-04,53
+T0135,E087,Advanced SQL,16,2025-05-25,76
+T0136,E089,Statistics for Data Science,30,2025-03-24,73
+T0137,E089,Machine Learning with Python,40,2026-03-27,59
+T0138,E090,Leadership Essentials,20,2026-06-14,78
+T0139,E091,NLP in Practice,36,2025-09-22,78
+T0140,E091,Cloud Data Engineering (AWS),32,2026-07-18,61
+T0141,E092,Power BI Dashboards,24,2023-09-10,80
+T0142,E092,Cloud Data Engineering (AWS),32,2025-04-22,79
+T0143,E092,Machine Learning with Python,40,2021-09-21,83
+T0144,E093,Statistics for Data Science,30,2026-07-24,77
+T0145,E093,Leadership Essentials,20,2024-11-02,54
+T0146,E094,Advanced SQL,16,2026-06-26,84
+T0147,E095,Cloud Data Engineering (AWS),32,2025-08-19,81
+T0148,E095,NLP in Practice,36,2026-03-28,97
+T0149,E095,NLP in Practice,36,2026-06-02,70
+T0150,E096,Advanced SQL,16,2024-02-26,83
+T0151,E096,Advanced SQL,16,2022-10-20,71
+T0152,E096,Cloud Data Engineering (AWS),32,2023-07-29,73
+T0153,E096,Machine Learning with Python,40,2024-09-18,72
+T0154,E098,Statistics for Data Science,30,2026-08-20,74
+T0155,E098,Cloud Data Engineering (AWS),32,2026-03-27,72
+T0156,E098,Deep Learning Fundamentals,48,2026-10-20,90
+T0157,E098,Leadership Essentials,20,2026-08-06,90
+T0158,E098,Cloud Data Engineering (AWS),32,2026-11-05,74
+T0159,E099,Advanced SQL,16,2026-11-12,87
+T0160,E100,Deep Learning Fundamentals,48,2026-03-14,75
+T0161,E100,Machine Learning with Python,40,2025-09-07,90
+T0162,E100,Power BI Dashboards,24,2024-03-27,72
+T0163,E100,Leadership Essentials,20,2023-09-14,85
+T0164,E101,Leadership Essentials,20,2026-02-14,82
+T0165,E102,Statistics for Data Science,30,2026-09-17,69
+T0166,E102,Data Storytelling,12,2025-08-09,78
+T0167,E102,Deep Learning Fundamentals,48,2025-01-31,82
+T0168,E103,Data Storytelling,12,2026-02-11,88
+T0169,E103,Data Storytelling,12,2024-10-27,91
+T0170,E104,Statistics for Data Science,30,2026-07-24,83
+T0171,E104,Data Storytelling,12,2026-04-27,86
+T0172,E105,NLP in Practice,36,2025-01-19,82
+T0173,E106,NLP in Practice,36,2022-02-06,93
+T0174,E106,NLP in Practice,36,2021-04-19,76
+T0175,E107,Statistics for Data Science,30,2022-06-25,95
+T0176,E108,Data Storytelling,12,2026-08-20,72
+T0177,E108,Power BI Dashboards,24,2025-03-15,75
+T0178,E109,Advanced SQL,16,2026-04-16,59
+T0179,E109,Machine Learning with Python,40,2026-10-26,69
+T0180,E109,Statistics for Data Science,30,2026-11-09,65
+T0181,E109,NLP in Practice,36,2026-07-25,78
+T0182,E111,Machine Learning with Python,40,2025-05-26,64
+T0183,E111,NLP in Practice,36,2025-01-30,99
+T0184,E112,NLP in Practice,36,2021-12-15,62
+T0185,E112,NLP in Practice,36,2025-04-12,97
+T0186,E112,Advanced SQL,16,2024-08-12,73
+T0187,E113,Leadership Essentials,20,2024-03-09,85
+T0188,E113,Leadership Essentials,20,2025-12-21,76
+T0189,E114,Statistics for Data Science,30,2025-10-26,72
+T0190,E115,NLP in Practice,36,2026-06-10,67
+T0191,E115,Cloud Data Engineering (AWS),32,2023-08-24,63
+T0192,E115,Power BI Dashboards,24,2024-07-17,74
+T0193,E116,NLP in Practice,36,2025-01-05,81
+T0194,E117,Deep Learning Fundamentals,48,2026-03-07,61
+T0195,E117,Machine Learning with Python,40,2026-01-29,74
+T0196,E117,Statistics for Data Science,30,2025-11-04,95
+T0197,E118,Power BI Dashboards,24,2026-01-09,88
+T0198,E120,Machine Learning with Python,40,2023-09-08,89
+T0199,E120,Statistics for Data Science,30,2021-10-06,78
+T0200,E122,Cloud Data Engineering (AWS),32,2026-06-04,71
+T0201,E122,Data Storytelling,12,2026-11-09,73
+T0202,E123,NLP in Practice,36,2025-12-11,85
+T0203,E123,Advanced SQL,16,2025-12-28,70
+T0204,E123,NLP in Practice,36,2026-05-28,87
+T0205,E123,Cloud Data Engineering (AWS),32,2026-04-21,69
+T0206,E123,Data Storytelling,12,2025-12-01,75
+T0207,E125,NLP in Practice,36,2025-12-03,88
+T0208,E126,Leadership Essentials,20,2026-10-06,100
+T0209,E126,Deep Learning Fundamentals,48,2026-09-20,84
+T0210,E126,Machine Learning with Python,40,2026-08-07,77
+T0211,E127,Power BI Dashboards,24,2026-04-17,89
+T0212,E128,Leadership Essentials,20,2026-09-29,64
+T0213,E129,Machine Learning with Python,40,2023-11-03,68
+T0214,E129,Advanced SQL,16,2026-08-15,79
+T0215,E129,Statistics for Data Science,30,2023-03-03,91
+T0216,E129,Cloud Data Engineering (AWS),32,2025-12-17,82
+T0217,E129,Deep Learning Fundamentals,48,2024-07-05,66
+T0218,E130,Deep Learning Fundamentals,48,2025-12-26,74
+T0219,E131,Data Storytelling,12,2026-04-18,71
+T0220,E131,Machine Learning with Python,40,2026-02-24,84
+T0221,E131,Power BI Dashboards,24,2026-06-16,79
+T0222,E132,Machine Learning with Python,40,2025-12-16,82
+T0223,E132,Statistics for Data Science,30,2025-10-15,69
+T0224,E133,Machine Learning with Python,40,2025-12-15,80
+T0225,E134,Leadership Essentials,20,2026-06-27,91
+T0226,E136,Data Storytelling,12,2026-04-14,72
+T0227,E137,Leadership Essentials,20,2025-10-17,73
+T0228,E137,NLP in Practice,36,2026-08-17,56
+T0229,E138,Cloud Data Engineering (AWS),32,2026-11-01,92
+T0230,E139,Statistics for Data Science,30,2025-03-12,71
+T0231,E140,Advanced SQL,16,2025-09-29,88
+T0232,E140,Leadership Essentials,20,2025-06-03,67
+T0233,E140,Power BI Dashboards,24,2025-10-17,68
+T0234,E140,Data Storytelling,12,2026-07-17,64
+T0235,E142,Power BI Dashboards,24,2023-09-24,87
+T0236,E142,Power BI Dashboards,24,2025-02-14,79
+T0237,E143,Statistics for Data Science,30,2023-03-26,70
+T0238,E145,NLP in Practice,36,2026-01-24,66
+T0239,E145,Deep Learning Fundamentals,48,2026-11-12,88
+T0240,E146,Advanced SQL,16,2024-08-02,63
+T0241,E147,Leadership Essentials,20,2025-12-15,79
+T0242,E147,NLP in Practice,36,2026-01-18,85
+T0243,E148,Power BI Dashboards,24,2026-11-02,84
+T0244,E150,Deep Learning Fundamentals,48,2026-04-04,90
+T0245,E150,Data Storytelling,12,2025-10-13,71
+T0246,E150,Statistics for Data Science,30,2025-02-28,80
+T0247,E151,Advanced SQL,16,2025-04-24,66
+T0248,E151,Leadership Essentials,20,2026-01-06,74
+T0249,E152,Statistics for Data Science,30,2024-08-24,76
+T0250,E152,Deep Learning Fundamentals,48,2026-02-07,60
+T0251,E152,Power BI Dashboards,24,2024-01-05,74
+T0252,E155,Cloud Data Engineering (AWS),32,2026-02-02,76
+T0253,E155,Data Storytelling,12,2026-01-25,87
+T0254,E155,Statistics for Data Science,30,2024-10-24,94
+T0255,E156,Power BI Dashboards,24,2023-03-21,79
+T0256,E156,Data Storytelling,12,2025-07-11,82
+T0257,E157,Data Storytelling,12,2026-08-30,78
+T0258,E159,Data Storytelling,12,2025-11-29,92
+T0259,E160,Data Storytelling,12,2026-03-21,80
+T0260,E160,NLP in Practice,36,2026-11-07,81
+T0261,E161,Advanced SQL,16,2022-08-27,54
+T0262,E163,Cloud Data Engineering (AWS),32,2026-07-08,91
+T0263,E164,Data Storytelling,12,2026-10-28,65
+T0264,E164,Statistics for Data Science,30,2026-09-21,53
+T0265,E164,Deep Learning Fundamentals,48,2026-09-09,78
+T0266,E165,Data Storytelling,12,2026-04-03,73
+T0267,E165,Power BI Dashboards,24,2025-02-23,85
+T0268,E165,Leadership Essentials,20,2024-11-21,58
+T0269,E166,Statistics for Data Science,30,2026-01-04,74
+T0270,E166,Cloud Data Engineering (AWS),32,2026-10-20,74
+T0271,E167,Machine Learning with Python,40,2025-08-09,63
+T0272,E167,Statistics for Data Science,30,2026-01-28,65
+T0273,E167,Cloud Data Engineering (AWS),32,2025-08-23,90
+T0274,E168,Statistics for Data Science,30,2023-03-19,87
+T0275,E168,Deep Learning Fundamentals,48,2025-09-18,79
+T0276,E169,Deep Learning Fundamentals,48,2026-11-06,56
+T0277,E169,Machine Learning with Python,40,2026-03-20,83
+T0278,E169,NLP in Practice,36,2026-08-08,79
+T0279,E169,Machine Learning with Python,40,2026-06-22,88
+T0280,E169,Statistics for Data Science,30,2026-04-24,83
+T0281,E170,Deep Learning Fundamentals,48,2024-02-24,85
+T0282,E170,Power BI Dashboards,24,2026-08-15,82
+T0283,E170,Machine Learning with Python,40,2026-06-16,69
+T0284,E171,Leadership Essentials,20,2025-01-17,66
+T0285,E172,Machine Learning with Python,40,2026-05-06,76
+T0286,E173,Statistics for Data Science,30,2026-04-27,64
+T0287,E173,Data Storytelling,12,2026-06-21,75
+T0288,E173,Deep Learning Fundamentals,48,2025-11-29,80
+T0289,E173,Cloud Data Engineering (AWS),32,2026-02-02,74
+T0290,E174,Data Storytelling,12,2023-07-29,74
+T0291,E174,Data Storytelling,12,2025-08-16,77
+T0292,E174,Deep Learning Fundamentals,48,2024-08-24,94
+T0293,E175,Leadership Essentials,20,2026-08-13,68
+T0294,E176,Statistics for Data Science,30,2026-04-28,64
+T0295,E176,NLP in Practice,36,2024-08-21,73
+T0296,E177,Statistics for Data Science,30,2025-12-02,81
+T0297,E178,NLP in Practice,36,2026-05-03,87
+T0298,E178,Power BI Dashboards,24,2026-10-04,64
+T0299,E178,Cloud Data Engineering (AWS),32,2026-03-01,75
+T0300,E179,Statistics for Data Science,30,2025-12-12,73
+T0301,E179,NLP in Practice,36,2026-10-24,74
+T0302,E179,Leadership Essentials,20,2026-09-04,85
+T0303,E179,Data Storytelling,12,2026-01-15,78
+T0304,E181,Deep Learning Fundamentals,48,2026-04-24,67
+T0305,E181,Power BI Dashboards,24,2026-01-25,78
+T0306,E182,Machine Learning with Python,40,2022-04-19,73
+T0307,E183,Deep Learning Fundamentals,48,2026-04-10,70
+T0308,E184,Machine Learning with Python,40,2026-06-10,99
+T0309,E184,Deep Learning Fundamentals,48,2026-03-13,67
+T0310,E185,Machine Learning with Python,40,2026-04-11,80
+T0311,E185,Advanced SQL,16,2022-06-10,77
+T0312,E186,Power BI Dashboards,24,2026-03-04,69
+T0313,E186,NLP in Practice,36,2026-08-31,72
+T0314,E187,Statistics for Data Science,30,2026-06-10,75
+T0315,E187,Power BI Dashboards,24,2026-10-01,84
+T0316,E187,Deep Learning Fundamentals,48,2026-08-11,82
+T0317,E188,Data Storytelling,12,2026-10-27,92
+T0318,E190,Deep Learning Fundamentals,48,2024-07-09,90
+T0319,E190,Data Storytelling,12,2026-04-20,100
+T0320,E190,Deep Learning Fundamentals,48,2024-05-02,75
+T0321,E192,Deep Learning Fundamentals,48,2023-02-11,66
+T0322,E192,Machine Learning with Python,40,2020-08-12,80
+T0323,E193,Deep Learning Fundamentals,48,2025-07-14,85
+T0324,E193,Statistics for Data Science,30,2025-07-11,84
+T0325,E193,Deep Learning Fundamentals,48,2025-07-29,72
+T0326,E194,Advanced SQL,16,2026-06-19,59
+T0327,E195,Machine Learning with Python,40,2026-09-04,85
+T0328,E195,Power BI Dashboards,24,2026-04-05,75
+T0329,E195,NLP in Practice,36,2026-08-18,72
+T0330,E195,Machine Learning with Python,40,2026-06-03,71
+T0331,E195,Machine Learning with Python,40,2026-02-21,74
+T0332,E198,Advanced SQL,16,2026-05-22,72
+T0333,E199,Machine Learning with Python,40,2026-03-22,86
+T0334,E199,Power BI Dashboards,24,2026-02-03,78
+T0335,E200,NLP in Practice,36,2025-02-17,57
+T0336,E200,Data Storytelling,12,2025-11-02,81
+T0337,E200,Data Storytelling,12,2025-09-07,83
+T0338,E201,NLP in Practice,36,2026-09-25,87
+T0339,E201,NLP in Practice,36,2026-10-01,80
+T0340,E201,Leadership Essentials,20,2026-09-28,68
+T0341,E202,Advanced SQL,16,2026-03-24,73
+T0342,E203,Deep Learning Fundamentals,48,2026-06-22,81
+T0343,E205,Deep Learning Fundamentals,48,2023-04-13,72
+T0344,E205,Advanced SQL,16,2024-12-13,97
+T0345,E205,Machine Learning with Python,40,2026-06-20,100
+T0346,E206,NLP in Practice,36,2025-09-22,87
+T0347,E207,Machine Learning with Python,40,2024-01-12,75
+T0348,E207,Leadership Essentials,20,2025-11-09,89
+T0349,E207,Power BI Dashboards,24,2024-04-09,93
+T0350,E208,Machine Learning with Python,40,2026-09-13,51
+T0351,E208,NLP in Practice,36,2026-03-11,64
+T0352,E209,Leadership Essentials,20,2024-05-09,75
+T0353,E210,Power BI Dashboards,24,2025-08-22,88
+T0354,E210,Statistics for Data Science,30,2026-11-09,94
+T0355,E210,Data Storytelling,12,2025-05-28,90
+T0356,E211,Leadership Essentials,20,2025-09-16,76
+T0357,E211,Data Storytelling,12,2026-01-10,68
+T0358,E212,Leadership Essentials,20,2026-10-04,77
+T0359,E213,Cloud Data Engineering (AWS),32,2025-04-18,62
+T0360,E213,Power BI Dashboards,24,2026-02-22,83
+T0361,E214,Cloud Data Engineering (AWS),32,2025-10-09,75
+T0362,E215,Cloud Data Engineering (AWS),32,2026-08-18,80
+T0363,E215,Advanced SQL,16,2026-10-05,73
+T0364,E215,Leadership Essentials,20,2026-02-18,69
+T0365,E216,Advanced SQL,16,2025-08-20,69
+T0366,E218,Statistics for Data Science,30,2026-03-05,76
+T0367,E219,Machine Learning with Python,40,2026-02-28,78
+T0368,E221,Leadership Essentials,20,2023-07-26,92
+T0369,E221,Power BI Dashboards,24,2024-02-16,83
+T0370,E221,Deep Learning Fundamentals,48,2025-08-12,100
+T0371,E221,Cloud Data Engineering (AWS),32,2025-01-24,92
+T0372,E222,Data Storytelling,12,2026-09-17,80
+T0373,E222,Data Storytelling,12,2026-02-28,76
+T0374,E222,Leadership Essentials,20,2026-11-20,80
+T0375,E222,Data Storytelling,12,2026-02-03,80
+T0376,E222,Power BI Dashboards,24,2025-12-15,72
+T0377,E225,Leadership Essentials,20,2024-12-19,85
+T0378,E226,Advanced SQL,16,2024-09-26,77
+T0379,E227,Deep Learning Fundamentals,48,2021-07-11,82
+T0380,E229,Deep Learning Fundamentals,48,2026-11-03,93
+T0381,E229,Deep Learning Fundamentals,48,2026-02-09,47
+T0382,E229,Advanced SQL,16,2026-01-14,79
+T0383,E229,Cloud Data Engineering (AWS),32,2026-11-22,88
+T0384,E231,Machine Learning with Python,40,2023-05-19,80
+T0385,E232,NLP in Practice,36,2025-09-05,90
+T0386,E234,Deep Learning Fundamentals,48,2023-07-08,62
+T0387,E236,Machine Learning with Python,40,2026-09-09,93
+T0388,E236,Advanced SQL,16,2026-11-17,76
+T0389,E237,Cloud Data Engineering (AWS),32,2026-08-01,86
+T0390,E238,Statistics for Data Science,30,2025-12-13,77
+T0391,E238,Deep Learning Fundamentals,48,2024-04-20,69
+T0392,E238,Statistics for Data Science,30,2026-04-01,80
+T0393,E239,Advanced SQL,16,2025-05-22,80
+T0394,E241,Power BI Dashboards,24,2026-08-05,81
+T0395,E241,Power BI Dashboards,24,2026-06-21,75
+T0396,E242,NLP in Practice,36,2024-08-30,62
+T0397,E243,Cloud Data Engineering (AWS),32,2025-11-19,99
+T0398,E243,Machine Learning with Python,40,2026-10-28,74
+T0399,E243,Data Storytelling,12,2026-06-16,82
+T0400,E243,Machine Learning with Python,40,2026-10-15,72
+T0401,E244,Leadership Essentials,20,2025-03-16,73
+T0402,E244,Machine Learning with Python,40,2025-06-07,88
+T0403,E245,Advanced SQL,16,2026-09-04,73
+T0404,E245,Data Storytelling,12,2026-11-21,87
+T0405,E245,NLP in Practice,36,2026-06-12,100
+T0406,E245,Leadership Essentials,20,2026-09-16,89
+T0407,E246,Advanced SQL,16,2025-03-10,80
+T0408,E249,Advanced SQL,16,2024-11-25,70
+T0409,E249,Deep Learning Fundamentals,48,2024-03-13,84
+T0410,E249,NLP in Practice,36,2024-05-03,75
+T0411,E250,Power BI Dashboards,24,2025-03-27,75
+T0412,E251,Power BI Dashboards,24,2022-12-21,72
+T0413,E252,NLP in Practice,36,2026-05-06,75
+T0414,E252,NLP in Practice,36,2026-08-23,73
+T0415,E252,Power BI Dashboards,24,2025-07-08,77
+T0416,E253,Statistics for Data Science,30,2025-10-22,73
+T0417,E253,Power BI Dashboards,24,2026-03-28,66
+T0418,E254,Deep Learning Fundamentals,48,2026-09-17,85
+T0419,E254,Advanced SQL,16,2026-03-01,80
+T0420,E256,Advanced SQL,16,2026-10-22,70
+T0421,E256,NLP in Practice,36,2026-08-02,90
+T0422,E256,Cloud Data Engineering (AWS),32,2026-11-21,58
+T0423,E256,Data Storytelling,12,2025-07-16,81
+T0424,E256,NLP in Practice,36,2026-06-20,75
+T0425,E258,Advanced SQL,16,2025-05-27,74
+T0426,E258,Statistics for Data Science,30,2025-04-30,74
+T0427,E259,Deep Learning Fundamentals,48,2026-09-15,74
+T0428,E259,Data Storytelling,12,2026-03-18,78
+T0429,E260,Cloud Data Engineering (AWS),32,2026-03-19,84
+T0430,E260,Statistics for Data Science,30,2026-01-29,78
+T0431,E261,Machine Learning with Python,40,2026-04-28,89
+T0432,E261,Power BI Dashboards,24,2026-01-02,81
+T0433,E262,Deep Learning Fundamentals,48,2026-01-07,90
+T0434,E264,Statistics for Data Science,30,2026-07-14,86
+T0435,E264,Advanced SQL,16,2026-07-29,61
+T0436,E264,NLP in Practice,36,2025-09-21,85
+T0437,E265,Power BI Dashboards,24,2025-01-06,92
+T0438,E265,Deep Learning Fundamentals,48,2025-11-18,85
+T0439,E265,Deep Learning Fundamentals,48,2026-04-30,91
+T0440,E266,Leadership Essentials,20,2025-09-08,68
+T0441,E267,Machine Learning with Python,40,2026-11-03,83
+T0442,E268,NLP in Practice,36,2024-11-06,62
+T0443,E269,NLP in Practice,36,2025-11-29,70
+T0444,E269,Machine Learning with Python,40,2026-06-16,89
+T0445,E269,Cloud Data Engineering (AWS),32,2025-07-06,91
+T0446,E270,Deep Learning Fundamentals,48,2026-09-08,66
+T0447,E270,Advanced SQL,16,2026-10-13,82
+T0448,E270,Machine Learning with Python,40,2026-04-29,71
+T0449,E270,Cloud Data Engineering (AWS),32,2026-11-09,64
+T0450,E271,NLP in Practice,36,2026-11-14,65
+T0451,E271,Machine Learning with Python,40,2026-06-19,95
+T0452,E271,Deep Learning Fundamentals,48,2025-07-08,85
+T0453,E271,Statistics for Data Science,30,2026-02-23,72
+T0454,E272,Deep Learning Fundamentals,48,2026-08-26,61
+T0455,E273,NLP in Practice,36,2026-10-22,61
+T0456,E276,Power BI Dashboards,24,2024-12-18,64
+T0457,E276,Advanced SQL,16,2024-09-13,81
+T0458,E277,Cloud Data Engineering (AWS),32,2026-10-23,75
+T0459,E277,Deep Learning Fundamentals,48,2026-10-15,97
+T0460,E278,Power BI Dashboards,24,2026-10-17,85
+T0461,E278,NLP in Practice,36,2025-06-03,65
+T0462,E279,Power BI Dashboards,24,2020-07-29,63
+T0463,E279,Cloud Data Engineering (AWS),32,2025-06-06,66
+T0464,E279,Machine Learning with Python,40,2025-03-06,72
+T0465,E280,Cloud Data Engineering (AWS),32,2025-01-26,55
+T0466,E280,Deep Learning Fundamentals,48,2025-02-25,87
+T0467,E280,Leadership Essentials,20,2025-08-13,92
+T0468,E280,Leadership Essentials,20,2025-07-25,83
+T0469,E281,Deep Learning Fundamentals,48,2024-12-14,89
+T0470,E281,Leadership Essentials,20,2024-12-01,87
+T0471,E282,Leadership Essentials,20,2025-05-16,71
+T0472,E283,Statistics for Data Science,30,2026-10-08,82
+T0473,E284,Deep Learning Fundamentals,48,2025-10-03,76
+T0474,E284,NLP in Practice,36,2024-08-08,82
+T0475,E284,Cloud Data Engineering (AWS),32,2025-07-12,61
+T0476,E285,Advanced SQL,16,2025-09-18,81
+T0477,E285,Deep Learning Fundamentals,48,2026-07-14,69
+T0478,E286,Cloud Data Engineering (AWS),32,2026-04-12,93
+T0479,E286,Power BI Dashboards,24,2026-04-27,69
+T0480,E286,Leadership Essentials,20,2025-12-14,64
+T0481,E287,NLP in Practice,36,2026-05-23,84
+T0482,E288,Data Storytelling,12,2025-07-16,89
+T0483,E288,Data Storytelling,12,2026-10-06,90
+T0484,E288,Cloud Data Engineering (AWS),32,2025-11-21,76
+T0485,E290,Deep Learning Fundamentals,48,2026-07-08,91
+T0486,E290,Advanced SQL,16,2025-05-30,86
+T0487,E291,Deep Learning Fundamentals,48,2023-03-16,98
+T0488,E291,Leadership Essentials,20,2022-09-04,70
+T0489,E292,Advanced SQL,16,2026-04-28,71
+T0490,E293,Advanced SQL,16,2023-07-31,78
+T0491,E293,Data Storytelling,12,2022-02-25,60
+T0492,E293,Statistics for Data Science,30,2021-10-05,81
+T0493,E294,Data Storytelling,12,2019-10-18,73
+T0494,E294,Leadership Essentials,20,2025-07-28,75
+T0495,E294,Statistics for Data Science,30,2025-08-21,83
+T0496,E295,Deep Learning Fundamentals,48,2024-12-17,79
+T0497,E296,Power BI Dashboards,24,2026-05-25,81
+T0498,E297,Leadership Essentials,20,2024-02-18,87
+T0499,E297,Power BI Dashboards,24,2025-11-11,86
+T0500,E297,Deep Learning Fundamentals,48,2024-11-09,79
+T0501,E298,Advanced SQL,16,2025-11-17,77
+T0502,E300,Leadership Essentials,20,2026-02-10,82
+T0503,E301,Cloud Data Engineering (AWS),32,2026-06-22,77
+T0504,E302,Advanced SQL,16,2020-07-29,85
+T0505,E303,Statistics for Data Science,30,2024-09-02,78
+T0506,E303,Advanced SQL,16,2025-08-25,83
+T0507,E303,Power BI Dashboards,24,2023-12-28,90
+T0508,E304,Machine Learning with Python,40,2023-09-16,88
+T0509,E304,NLP in Practice,36,2024-09-05,90
+T0510,E306,Cloud Data Engineering (AWS),32,2026-03-29,91
+T0511,E306,NLP in Practice,36,2025-03-07,69
+T0512,E307,NLP in Practice,36,2026-07-27,92
+T0513,E307,Data Storytelling,12,2026-09-05,88
+T0514,E308,Cloud Data Engineering (AWS),32,2026-10-12,70
+T0515,E308,Advanced SQL,16,2025-08-10,92
+T0516,E308,Data Storytelling,12,2025-11-07,74
+T0517,E308,Data Storytelling,12,2025-08-14,71
+T0518,E309,NLP in Practice,36,2026-10-20,73
+T0519,E311,Power BI Dashboards,24,2022-07-01,75
+T0520,E312,Deep Learning Fundamentals,48,2026-03-05,85
+T0521,E312,Statistics for Data Science,30,2026-10-12,82
+T0522,E312,Leadership Essentials,20,2025-10-26,100
+T0523,E312,Cloud Data Engineering (AWS),32,2026-08-01,80
+T0524,E316,NLP in Practice,36,2026-08-16,61
+T0525,E317,Statistics for Data Science,30,2026-04-23,60
+T0526,E318,Cloud Data Engineering (AWS),32,2026-08-18,83
+T0527,E318,Leadership Essentials,20,2026-08-24,87
+T0528,E318,Data Storytelling,12,2026-10-07,65
+T0529,E318,Machine Learning with Python,40,2026-02-17,87
+T0530,E318,Leadership Essentials,20,2026-04-24,79
+T0531,E319,Advanced SQL,16,2026-02-02,63
+T0532,E319,Advanced SQL,16,2026-05-15,67
+T0533,E320,Leadership Essentials,20,2026-10-16,96
+T0534,E320,Deep Learning Fundamentals,48,2026-09-17,82
+T0535,E322,Advanced SQL,16,2026-03-31,82
+T0536,E325,Leadership Essentials,20,2026-07-01,64
+T0537,E327,Deep Learning Fundamentals,48,2025-08-13,75
+T0538,E328,Power BI Dashboards,24,2024-07-16,79
+T0539,E328,Leadership Essentials,20,2024-12-14,86
+T0540,E328,Data Storytelling,12,2025-01-04,59
+T0541,E329,Power BI Dashboards,24,2025-07-28,67
+T0542,E329,NLP in Practice,36,2026-09-23,78
+T0543,E329,NLP in Practice,36,2026-06-17,63
+T0544,E329,Machine Learning with Python,40,2026-02-15,65
+T0545,E330,Deep Learning Fundamentals,48,2026-05-01,80
+T0546,E330,Leadership Essentials,20,2026-03-27,77
+T0547,E330,Leadership Essentials,20,2026-10-04,64
+T0548,E330,Statistics for Data Science,30,2026-08-22,70
+T0549,E331,NLP in Practice,36,2025-06-23,73
+T0550,E332,Power BI Dashboards,24,2026-01-18,74
+T0551,E333,Deep Learning Fundamentals,48,2025-01-12,76
+T0552,E333,Advanced SQL,16,2025-09-02,78
+T0553,E334,NLP in Practice,36,2020-07-04,80
+T0554,E335,Cloud Data Engineering (AWS),32,2025-06-19,59
+T0555,E336,Power BI Dashboards,24,2026-01-22,83
+T0556,E336,Power BI Dashboards,24,2026-08-10,84
+T0557,E337,Power BI Dashboards,24,2026-11-24,70
+T0558,E338,Power BI Dashboards,24,2025-11-04,75
+T0559,E339,Data Storytelling,12,2025-02-25,84
+T0560,E340,Machine Learning with Python,40,2024-12-02,71
+T0561,E341,Machine Learning with Python,40,2025-12-26,100
+T0562,E341,Data Storytelling,12,2025-05-17,82
+T0563,E343,Machine Learning with Python,40,2026-07-09,73
+T0564,E343,Deep Learning Fundamentals,48,2026-03-09,68
+T0565,E343,Statistics for Data Science,30,2026-04-27,52
+T0566,E344,Power BI Dashboards,24,2026-06-12,72
+T0567,E344,Statistics for Data Science,30,2025-12-26,91
+T0568,E344,Deep Learning Fundamentals,48,2025-08-25,85
+T0569,E344,Statistics for Data Science,30,2026-01-06,95
+T0570,E345,Leadership Essentials,20,2026-03-04,79
+T0571,E346,Power BI Dashboards,24,2026-06-20,79
+T0572,E346,Deep Learning Fundamentals,48,2026-07-01,77
+T0573,E346,Machine Learning with Python,40,2026-05-03,79
+T0574,E347,NLP in Practice,36,2026-01-13,66
+T0575,E347,Cloud Data Engineering (AWS),32,2026-11-12,88
+T0576,E348,Leadership Essentials,20,2026-03-25,71
+T0577,E348,Machine Learning with Python,40,2025-11-12,76
+T0578,E349,Leadership Essentials,20,2025-07-12,88
+T0579,E349,Machine Learning with Python,40,2024-03-16,72
+T0580,E350,Deep Learning Fundamentals,48,2026-07-07,76
+T0581,E351,Statistics for Data Science,30,2021-03-12,61
+T0582,E352,NLP in Practice,36,2026-06-20,60
+T0583,E352,Machine Learning with Python,40,2025-12-14,83
+T0584,E353,Advanced SQL,16,2024-08-08,74
+T0585,E354,Deep Learning Fundamentals,48,2025-01-06,82
+T0586,E354,Deep Learning Fundamentals,48,2024-02-07,67
+T0587,E354,Data Storytelling,12,2023-02-01,75
+T0588,E354,NLP in Practice,36,2023-09-17,78
+T0589,E357,NLP in Practice,36,2026-06-20,81
+T0590,E357,Power BI Dashboards,24,2026-03-10,79
+T0591,E358,Cloud Data Engineering (AWS),32,2024-09-24,66
+T0592,E360,Data Storytelling,12,2025-05-31,91
+T0593,E361,Leadership Essentials,20,2026-03-12,81
+T0594,E361,Power BI Dashboards,24,2026-09-10,82
+T0595,E362,Cloud Data Engineering (AWS),32,2026-10-25,74
+T0596,E363,Leadership Essentials,20,2026-06-29,75
+T0597,E363,Deep Learning Fundamentals,48,2026-06-11,85
+T0598,E364,NLP in Practice,36,2026-10-09,63
+T0599,E364,Advanced SQL,16,2025-12-10,70
+T0600,E364,Cloud Data Engineering (AWS),32,2026-05-24,71
+T0601,E364,Power BI Dashboards,24,2026-02-10,80
+T0602,E365,Data Storytelling,12,2025-04-05,61
+T0603,E365,Leadership Essentials,20,2023-04-11,79
+T0604,E365,Machine Learning with Python,40,2025-04-17,84
+T0605,E365,Advanced SQL,16,2025-10-26,88
+T0606,E366,NLP in Practice,36,2026-05-09,82
+T0607,E367,Statistics for Data Science,30,2025-08-10,93
+T0608,E367,Data Storytelling,12,2026-01-08,63
+T0609,E369,Machine Learning with Python,40,2025-11-30,89
+T0610,E371,NLP in Practice,36,2025-07-19,78
+T0611,E371,Leadership Essentials,20,2026-06-08,74
+T0612,E372,Data Storytelling,12,2025-10-24,75
+T0613,E372,Deep Learning Fundamentals,48,2026-07-01,78
+T0614,E373,Power BI Dashboards,24,2024-03-23,81
+T0615,E373,Leadership Essentials,20,2021-09-03,83
+T0616,E373,Advanced SQL,16,2021-09-03,60
+T0617,E374,Machine Learning with Python,40,2026-02-12,77
+T0618,E375,Advanced SQL,16,2025-03-17,78
+T0619,E376,Machine Learning with Python,40,2024-12-04,80
+T0620,E376,Statistics for Data Science,30,2023-08-26,76
+T0621,E376,Leadership Essentials,20,2023-01-19,76
+T0622,E376,Power BI Dashboards,24,2025-10-16,73
+T0623,E377,Data Storytelling,12,2026-03-28,68
+T0624,E377,Deep Learning Fundamentals,48,2024-12-15,73
+T0625,E377,Statistics for Data Science,30,2025-03-03,79
+T0626,E378,NLP in Practice,36,2026-05-31,77
+T0627,E378,Power BI Dashboards,24,2026-08-17,77
+T0628,E379,Cloud Data Engineering (AWS),32,2026-08-01,83
+T0629,E379,Advanced SQL,16,2026-09-15,76
+T0630,E379,Statistics for Data Science,30,2026-08-09,63
+T0631,E380,Power BI Dashboards,24,2024-05-04,72
+T0632,E380,Cloud Data Engineering (AWS),32,2024-11-05,91
+T0633,E381,Data Storytelling,12,2026-06-12,84
+T0634,E381,Deep Learning Fundamentals,48,2026-09-24,79
+T0635,E384,Machine Learning with Python,40,2026-09-10,76
+T0636,E384,Power BI Dashboards,24,2026-08-04,60
+T0637,E385,Deep Learning Fundamentals,48,2022-02-25,65
+T0638,E386,NLP in Practice,36,2024-12-27,81
+T0639,E387,Advanced SQL,16,2026-09-02,76
+T0640,E388,Power BI Dashboards,24,2026-10-15,86
+T0641,E388,Leadership Essentials,20,2026-10-06,64
+T0642,E388,Statistics for Data Science,30,2026-06-22,78
+T0643,E388,Power BI Dashboards,24,2026-01-20,64
+T0644,E389,Machine Learning with Python,40,2022-07-01,89
+T0645,E389,NLP in Practice,36,2026-05-28,80
+T0646,E389,Leadership Essentials,20,2024-01-21,51
+T0647,E390,NLP in Practice,36,2025-11-26,60
+T0648,E391,Machine Learning with Python,40,2026-11-23,88
+T0649,E391,Power BI Dashboards,24,2026-11-01,86
+T0650,E391,Leadership Essentials,20,2026-04-08,100
+T0651,E392,Statistics for Data Science,30,2026-01-28,82
+T0652,E392,Data Storytelling,12,2025-12-13,57
+T0653,E393,Cloud Data Engineering (AWS),32,2025-12-04,57
+T0654,E394,Advanced SQL,16,2024-08-07,81
+T0655,E395,Leadership Essentials,20,2026-07-23,76
+T0656,E396,Power BI Dashboards,24,2023-05-04,65
+T0657,E396,Cloud Data Engineering (AWS),32,2026-04-23,100
+T0658,E397,Cloud Data Engineering (AWS),32,2026-01-31,87
+T0659,E397,Data Storytelling,12,2025-11-28,73
+T0660,E397,Deep Learning Fundamentals,48,2025-09-21,83
+T0661,E398,Machine Learning with Python,40,2026-01-31,89
+T0662,E398,Cloud Data Engineering (AWS),32,2026-04-18,72
+T0663,E399,Machine Learning with Python,40,2023-07-22,85
+T0664,E399,Cloud Data Engineering (AWS),32,2025-11-21,92
+T0665,E399,Leadership Essentials,20,2023-03-05,69
+T0666,E399,Statistics for Data Science,30,2025-11-08,74
+T0667,E400,Machine Learning with Python,40,2026-02-14,75
+T0668,E400,Machine Learning with Python,40,2025-11-27,74
+T0669,E402,Machine Learning with Python,40,2022-05-14,73
+T0670,E402,Data Storytelling,12,2022-03-27,91
+T0671,E403,NLP in Practice,36,2026-02-27,77
+T0672,E403,Leadership Essentials,20,2026-06-03,64
+T0673,E404,NLP in Practice,36,2026-05-25,78
+T0674,E404,Advanced SQL,16,2025-11-30,98
+T0675,E405,Power BI Dashboards,24,2026-05-09,60
+T0676,E405,Statistics for Data Science,30,2026-01-20,85
+T0677,E405,Cloud Data Engineering (AWS),32,2026-10-26,82
+T0678,E405,Leadership Essentials,20,2026-07-23,82
+T0679,E406,NLP in Practice,36,2026-09-09,75
+T0680,E406,Leadership Essentials,20,2026-10-02,80
+T0681,E406,Power BI Dashboards,24,2026-11-05,76
+T0682,E406,Cloud Data Engineering (AWS),32,2026-11-12,79
+T0683,E406,Power BI Dashboards,24,2026-09-17,75
+T0684,E407,Leadership Essentials,20,2025-07-14,85
+T0685,E407,Data Storytelling,12,2025-08-18,88
+T0686,E408,Statistics for Data Science,30,2026-07-10,73
+T0687,E409,Advanced SQL,16,2026-09-14,90
+T0688,E409,Power BI Dashboards,24,2026-09-22,70
+T0689,E409,Machine Learning with Python,40,2026-05-20,85
+T0690,E410,Leadership Essentials,20,2026-05-08,72
+T0691,E411,Data Storytelling,12,2026-11-09,70
+T0692,E411,Deep Learning Fundamentals,48,2026-07-04,86
+T0693,E411,Machine Learning with Python,40,2026-09-01,77
+T0694,E413,Deep Learning Fundamentals,48,2025-01-14,91
+T0695,E413,Machine Learning with Python,40,2026-04-14,58
+T0696,E414,Machine Learning with Python,40,2026-07-05,93
+T0697,E415,Advanced SQL,16,2026-02-17,82
+T0698,E415,Data Storytelling,12,2026-08-22,86
+T0699,E415,Advanced SQL,16,2026-06-25,75
+T0700,E415,Leadership Essentials,20,2026-09-04,73
+T0701,E416,Machine Learning with Python,40,2025-05-18,78
+T0702,E417,Advanced SQL,16,2025-02-21,69
+T0703,E417,Deep Learning Fundamentals,48,2025-09-17,59
+T0704,E417,Machine Learning with Python,40,2025-03-30,68
+T0705,E417,Advanced SQL,16,2025-03-21,70
+T0706,E419,Data Storytelling,12,2026-06-02,79
+T0707,E419,Machine Learning with Python,40,2021-05-13,76
+T0708,E419,NLP in Practice,36,2023-07-24,76
+T0709,E419,NLP in Practice,36,2021-06-08,68
+T0710,E420,Power BI Dashboards,24,2026-10-13,88
+T0711,E421,Cloud Data Engineering (AWS),32,2022-12-17,86
+T0712,E423,Machine Learning with Python,40,2026-10-11,91
+T0713,E424,Machine Learning with Python,40,2026-08-01,90
+T0714,E425,Power BI Dashboards,24,2021-07-29,70
+T0715,E426,Data Storytelling,12,2025-12-09,81
+T0716,E427,Advanced SQL,16,2025-10-22,74
+T0717,E427,Advanced SQL,16,2025-09-27,78
+T0718,E427,Cloud Data Engineering (AWS),32,2026-11-07,76
+T0719,E428,Leadership Essentials,20,2022-10-08,88
+T0720,E428,Power BI Dashboards,24,2023-09-12,75
+T0721,E429,Power BI Dashboards,24,2026-01-15,72
+T0722,E429,Machine Learning with Python,40,2026-07-03,91
+T0723,E429,Deep Learning Fundamentals,48,2026-11-17,75
+T0724,E430,Cloud Data Engineering (AWS),32,2025-04-01,81
+T0725,E430,Leadership Essentials,20,2025-03-17,54
+T0726,E431,Deep Learning Fundamentals,48,2026-11-21,85
+T0727,E432,Machine Learning with Python,40,2025-03-29,87
+T0728,E432,Advanced SQL,16,2025-03-18,81
+T0729,E432,Cloud Data Engineering (AWS),32,2024-02-09,99
+T0730,E433,Leadership Essentials,20,2026-05-26,65
+T0731,E433,NLP in Practice,36,2026-08-12,74
+T0732,E434,Deep Learning Fundamentals,48,2022-12-03,78
+T0733,E434,Machine Learning with Python,40,2025-03-14,76
+T0734,E434,Leadership Essentials,20,2023-07-10,89
+T0735,E434,Power BI Dashboards,24,2025-01-22,92
+T0736,E436,NLP in Practice,36,2026-10-31,81
+T0737,E437,Data Storytelling,12,2026-01-04,84
+T0738,E438,Statistics for Data Science,30,2023-09-14,76
+T0739,E438,Cloud Data Engineering (AWS),32,2025-11-25,90
+T0740,E438,Power BI Dashboards,24,2025-03-14,64
+T0741,E438,Deep Learning Fundamentals,48,2025-08-31,63
+T0742,E440,Statistics for Data Science,30,2026-06-02,73
+T0743,E441,Data Storytelling,12,2026-06-16,81
+T0744,E441,Power BI Dashboards,24,2026-05-25,79
+T0745,E443,Deep Learning Fundamentals,48,2026-11-24,79
+T0746,E444,Deep Learning Fundamentals,48,2022-03-24,79
+T0747,E445,Leadership Essentials,20,2020-01-18,67
+T0748,E446,NLP in Practice,36,2025-07-29,71
+T0749,E446,Leadership Essentials,20,2023-07-11,87
+T0750,E448,Machine Learning with Python,40,2025-08-07,79
+T0751,E448,Statistics for Data Science,30,2025-01-08,73
+T0752,E448,Leadership Essentials,20,2024-05-19,89
+T0753,E449,Machine Learning with Python,40,2026-01-10,59
+T0754,E450,Leadership Essentials,20,2026-10-30,60
+T0755,E451,Machine Learning with Python,40,2025-12-30,78
+T0756,E451,Machine Learning with Python,40,2026-01-28,84
+T0757,E452,Power BI Dashboards,24,2025-12-24,86
+T0758,E452,Data Storytelling,12,2026-03-30,80
+T0759,E453,NLP in Practice,36,2026-05-07,77
+T0760,E453,NLP in Practice,36,2026-02-14,60
+T0761,E453,Data Storytelling,12,2026-05-02,92
+T0762,E454,Machine Learning with Python,40,2025-12-13,82
+T0763,E455,Power BI Dashboards,24,2026-07-20,79
+T0764,E456,Power BI Dashboards,24,2026-03-22,69
+T0765,E456,Power BI Dashboards,24,2025-09-28,86
+T0766,E459,Advanced SQL,16,2026-01-14,72
+T0767,E459,Statistics for Data Science,30,2026-02-17,63
+T0768,E459,Power BI Dashboards,24,2025-09-07,95
+T0769,E460,Data Storytelling,12,2026-05-31,79
+T0770,E460,NLP in Practice,36,2026-09-04,65
+T0771,E461,Machine Learning with Python,40,2025-10-18,68
+T0772,E461,Data Storytelling,12,2026-02-03,66
+T0773,E462,Deep Learning Fundamentals,48,2026-06-26,74
+T0774,E463,Leadership Essentials,20,2026-09-17,77
+T0775,E463,Power BI Dashboards,24,2026-03-07,64
+T0776,E464,Deep Learning Fundamentals,48,2026-10-14,78
+T0777,E464,Cloud Data Engineering (AWS),32,2026-01-08,80
+T0778,E465,Advanced SQL,16,2024-08-26,76
+T0779,E466,Cloud Data Engineering (AWS),32,2023-05-11,67
+T0780,E467,Cloud Data Engineering (AWS),32,2026-03-09,75
+T0781,E469,Cloud Data Engineering (AWS),32,2025-05-10,82
+T0782,E469,Deep Learning Fundamentals,48,2026-05-11,72
+T0783,E469,Data Storytelling,12,2023-03-13,73
+T0784,E471,Power BI Dashboards,24,2026-09-11,78
+T0785,E472,Machine Learning with Python,40,2025-09-23,77
+T0786,E473,Leadership Essentials,20,2026-07-05,79
+T0787,E473,Machine Learning with Python,40,2025-12-25,83
+T0788,E474,Machine Learning with Python,40,2025-03-18,83
+T0789,E474,Leadership Essentials,20,2026-08-28,85
+T0790,E474,Power BI Dashboards,24,2026-01-22,94
+T0791,E475,Deep Learning Fundamentals,48,2025-02-14,72
+T0792,E475,Machine Learning with Python,40,2025-12-17,80
+T0793,E476,Advanced SQL,16,2025-06-06,78
+T0794,E476,NLP in Practice,36,2025-09-09,82
+T0795,E476,Deep Learning Fundamentals,48,2024-12-05,79
+T0796,E477,Advanced SQL,16,2024-01-09,86
+T0797,E478,Statistics for Data Science,30,2026-06-03,66
+T0798,E478,Statistics for Data Science,30,2026-06-01,72
+T0799,E478,Machine Learning with Python,40,2026-06-01,71
+T0800,E480,Deep Learning Fundamentals,48,2026-02-16,76
+T0801,E480,Power BI Dashboards,24,2026-03-04,82
+T0802,E480,Leadership Essentials,20,2026-02-20,73
+T0803,E481,Advanced SQL,16,2025-08-19,63
+T0804,E481,Machine Learning with Python,40,2026-05-14,80
+T0805,E481,Data Storytelling,12,2026-06-23,80
+T0806,E483,NLP in Practice,36,2026-06-10,82
+T0807,E484,Advanced SQL,16,2026-09-28,86
+T0808,E485,Data Storytelling,12,2024-10-25,82
+T0809,E485,NLP in Practice,36,2024-11-03,71
+T0810,E486,Data Storytelling,12,2026-11-22,86
+T0811,E486,Statistics for Data Science,30,2026-08-31,67
+T0812,E487,NLP in Practice,36,2025-06-07,87
+T0813,E488,Leadership Essentials,20,2025-04-29,100
+T0814,E489,Data Storytelling,12,2026-05-25,85
+T0815,E491,Data Storytelling,12,2025-10-01,78
+T0816,E491,Advanced SQL,16,2024-11-04,70
+T0817,E491,Power BI Dashboards,24,2026-08-25,74
+T0818,E492,Statistics for Data Science,30,2025-01-12,74
+T0819,E492,Leadership Essentials,20,2023-08-09,70
+T0820,E492,Statistics for Data Science,30,2023-11-11,61
+T0821,E494,Machine Learning with Python,40,2026-10-05,86
+T0822,E495,Advanced SQL,16,2026-07-08,99
+T0823,E495,NLP in Practice,36,2025-10-28,73
+T0824,E496,Power BI Dashboards,24,2026-01-10,75
+T0825,E496,NLP in Practice,36,2025-12-24,85
+T0826,E497,Leadership Essentials,20,2026-02-16,78
+T0827,E497,Cloud Data Engineering (AWS),32,2024-12-28,79
+T0828,E499,Data Storytelling,12,2025-06-22,83
+T0829,E500,Statistics for Data Science,30,2026-09-18,68
+T0830,E502,Statistics for Data Science,30,2026-06-01,91
+T0831,E502,NLP in Practice,36,2025-11-25,72
+T0832,E502,Machine Learning with Python,40,2026-06-23,76
+T0833,E503,Deep Learning Fundamentals,48,2026-03-03,73
+T0834,E503,Advanced SQL,16,2025-12-01,76
+T0835,E503,Cloud Data Engineering (AWS),32,2022-02-07,88
+T0836,E505,Data Storytelling,12,2024-06-09,74
+T0837,E505,NLP in Practice,36,2026-02-02,78
+T0838,E506,Advanced SQL,16,2026-07-31,76
+T0839,E508,Deep Learning Fundamentals,48,2024-12-08,72
+T0840,E508,Data Storytelling,12,2024-05-07,70
+T0841,E508,Deep Learning Fundamentals,48,2026-08-19,59
+T0842,E509,Data Storytelling,12,2021-12-09,78
+T0843,E509,Deep Learning Fundamentals,48,2024-06-03,69
+T0844,E510,Deep Learning Fundamentals,48,2026-06-09,71
+T0845,E510,Power BI Dashboards,24,2026-07-14,70
+T0846,E511,NLP in Practice,36,2023-09-03,69
+T0847,E512,Statistics for Data Science,30,2026-01-20,73
+T0848,E513,Advanced SQL,16,2025-10-04,84
+T0849,E515,Power BI Dashboards,24,2026-10-31,77
+T0850,E516,Machine Learning with Python,40,2026-04-02,88
+T0851,E516,Statistics for Data Science,30,2025-12-30,97
+T0852,E516,Cloud Data Engineering (AWS),32,2026-09-04,95
+T0853,E517,NLP in Practice,36,2024-03-29,68
+T0854,E517,Machine Learning with Python,40,2024-08-15,79
+T0855,E517,Machine Learning with Python,40,2025-10-11,59
+T0856,E517,Power BI Dashboards,24,2026-05-03,85
+T0857,E518,Advanced SQL,16,2026-10-19,92
+T0858,E518,Statistics for Data Science,30,2026-04-19,85
+T0859,E520,Statistics for Data Science,30,2025-11-15,72
+T0860,E520,Leadership Essentials,20,2026-10-06,82
+T0861,E521,Machine Learning with Python,40,2026-08-11,89
+T0862,E522,Data Storytelling,12,2026-10-23,78
+T0863,E522,Power BI Dashboards,24,2025-03-07,89
+T0864,E522,Cloud Data Engineering (AWS),32,2025-11-20,78
+T0865,E522,Deep Learning Fundamentals,48,2026-06-20,74
+T0866,E523,Data Storytelling,12,2026-04-03,79
+T0867,E523,NLP in Practice,36,2026-05-14,73
+T0868,E525,Cloud Data Engineering (AWS),32,2026-06-15,73
+T0869,E525,Machine Learning with Python,40,2025-01-29,62
+T0870,E526,NLP in Practice,36,2025-08-13,69
+T0871,E526,Machine Learning with Python,40,2024-05-28,72
+T0872,E526,Advanced SQL,16,2026-11-21,86
+T0873,E527,Advanced SQL,16,2026-08-22,81
+T0874,E527,Machine Learning with Python,40,2026-01-31,71
+T0875,E527,Deep Learning Fundamentals,48,2026-09-23,66
+T0876,E527,Statistics for Data Science,30,2026-10-04,76
+T0877,E528,Leadership Essentials,20,2025-06-23,85
+T0878,E529,Leadership Essentials,20,2025-05-26,83
+T0879,E531,Machine Learning with Python,40,2025-03-05,71
+T0880,E534,Data Storytelling,12,2025-09-29,82
+T0881,E534,Statistics for Data Science,30,2026-04-10,61
+T0882,E535,Cloud Data Engineering (AWS),32,2022-10-14,89
+T0883,E535,Statistics for Data Science,30,2023-11-07,88
+T0884,E535,Deep Learning Fundamentals,48,2023-11-26,83
+T0885,E537,Data Storytelling,12,2024-01-23,71
+T0886,E538,Machine Learning with Python,40,2024-08-08,56
+T0887,E539,Power BI Dashboards,24,2026-03-13,82
+T0888,E539,Data Storytelling,12,2026-06-11,62
+T0889,E540,Machine Learning with Python,40,2024-01-10,80
+T0890,E541,Power BI Dashboards,24,2026-08-01,94
+T0891,E541,Machine Learning with Python,40,2025-12-08,74
+T0892,E544,Power BI Dashboards,24,2023-05-26,92
+T0893,E544,Deep Learning Fundamentals,48,2024-12-29,79
+T0894,E544,Data Storytelling,12,2024-05-27,72
+T0895,E546,Deep Learning Fundamentals,48,2026-04-29,73
+T0896,E547,Deep Learning Fundamentals,48,2026-07-15,85
+T0897,E547,Statistics for Data Science,30,2026-08-27,93
+T0898,E548,Deep Learning Fundamentals,48,2026-09-10,68
+T0899,E548,Statistics for Data Science,30,2025-09-23,75
+T0900,E549,Leadership Essentials,20,2026-09-24,89
+T0901,E549,Leadership Essentials,20,2026-11-20,69
+T0902,E549,Leadership Essentials,20,2025-12-14,47
+T0903,E550,Machine Learning with Python,40,2026-05-12,54
+T0904,E550,Leadership Essentials,20,2026-10-25,89
+T0905,E551,Machine Learning with Python,40,2025-12-22,77
+T0906,E552,Machine Learning with Python,40,2026-02-18,83
+T0907,E552,Power BI Dashboards,24,2024-07-03,62
+T0908,E553,Statistics for Data Science,30,2025-07-10,75
+T0909,E554,NLP in Practice,36,2026-10-13,81
+T0910,E555,NLP in Practice,36,2025-08-24,70
+T0911,E555,Statistics for Data Science,30,2025-06-21,70
+T0912,E556,Machine Learning with Python,40,2020-07-08,76
+T0913,E557,Cloud Data Engineering (AWS),32,2026-11-05,81
+T0914,E558,Data Storytelling,12,2025-07-29,83
+T0915,E558,Leadership Essentials,20,2026-03-27,61
+T0916,E559,Cloud Data Engineering (AWS),32,2024-11-21,77
+T0917,E560,Power BI Dashboards,24,2023-01-29,68
+T0918,E560,Statistics for Data Science,30,2026-09-05,80
+T0919,E560,Leadership Essentials,20,2023-10-06,93
+T0920,E562,Leadership Essentials,20,2026-01-01,79
+T0921,E563,Power BI Dashboards,24,2023-04-21,71
+T0922,E563,Statistics for Data Science,30,2025-06-15,75
+T0923,E563,Machine Learning with Python,40,2025-12-31,85
+T0924,E563,Leadership Essentials,20,2024-12-31,86
+T0925,E563,Advanced SQL,16,2025-01-19,86
+T0926,E564,Machine Learning with Python,40,2026-05-02,85
+T0927,E567,NLP in Practice,36,2026-11-20,78
+T0928,E567,Advanced SQL,16,2026-08-04,69
+T0929,E567,Power BI Dashboards,24,2026-04-29,70
+T0930,E567,Cloud Data Engineering (AWS),32,2026-01-18,76
+T0931,E567,Cloud Data Engineering (AWS),32,2026-11-20,99
+T0932,E568,Machine Learning with Python,40,2026-08-24,73
+T0933,E572,Machine Learning with Python,40,2026-07-06,100
+T0934,E572,Statistics for Data Science,30,2026-03-07,90
+T0935,E572,NLP in Practice,36,2024-02-27,71
+T0936,E572,Leadership Essentials,20,2024-06-30,70
+T0937,E572,Advanced SQL,16,2024-11-26,75
+T0938,E574,Advanced SQL,16,2026-02-12,75
+T0939,E574,Power BI Dashboards,24,2023-07-31,71
+T0940,E575,Power BI Dashboards,24,2026-10-12,81
+T0941,E576,Cloud Data Engineering (AWS),32,2026-11-23,75
+T0942,E576,NLP in Practice,36,2025-09-28,77
+T0943,E576,Data Storytelling,12,2025-07-29,87
+T0944,E578,Cloud Data Engineering (AWS),32,2026-09-11,91
+T0945,E578,Data Storytelling,12,2023-01-27,75
+T0946,E579,Statistics for Data Science,30,2022-07-19,81
+T0947,E579,Advanced SQL,16,2022-03-20,80
+T0948,E580,Machine Learning with Python,40,2025-11-30,91
+T0949,E581,Power BI Dashboards,24,2025-09-22,83
+T0950,E581,Cloud Data Engineering (AWS),32,2026-01-26,98
+T0951,E583,Leadership Essentials,20,2025-04-28,73
+T0952,E584,NLP in Practice,36,2026-01-02,79
+T0953,E585,Data Storytelling,12,2024-12-20,83
+T0954,E586,Deep Learning Fundamentals,48,2025-02-14,69
+T0955,E586,Statistics for Data Science,30,2025-06-18,91
+T0956,E586,Machine Learning with Python,40,2025-12-11,83
+T0957,E587,Statistics for Data Science,30,2026-01-26,65
+T0958,E587,Cloud Data Engineering (AWS),32,2026-10-08,82
+T0959,E589,Power BI Dashboards,24,2024-04-01,79
+T0960,E590,Deep Learning Fundamentals,48,2024-08-17,84
+T0961,E590,Data Storytelling,12,2024-06-14,78
+T0962,E591,Deep Learning Fundamentals,48,2025-08-28,82
+T0963,E593,Machine Learning with Python,40,2026-01-19,87
+T0964,E593,Cloud Data Engineering (AWS),32,2026-08-07,68
+T0965,E593,Power BI Dashboards,24,2026-02-08,66
+T0966,E594,Advanced SQL,16,2026-06-24,76
+T0967,E595,Power BI Dashboards,24,2026-11-03,86
+T0968,E596,Machine Learning with Python,40,2026-06-05,90
+T0969,E596,NLP in Practice,36,2026-04-19,83
+T0970,E597,Deep Learning Fundamentals,48,2026-07-08,70
+T0971,E598,Deep Learning Fundamentals,48,2026-01-05,93
+T0972,E600,Cloud Data Engineering (AWS),32,2026-07-16,79
+T0973,E600,Deep Learning Fundamentals,48,2026-06-05,74
+T0974,E600,Deep Learning Fundamentals,48,2026-10-13,70
+T0975,E601,NLP in Practice,36,2026-10-29,77
+T0976,E602,Power BI Dashboards,24,2023-12-27,74
+T0977,E603,Data Storytelling,12,2025-09-21,77
+T0978,E603,NLP in Practice,36,2026-04-15,65
+T0979,E604,Machine Learning with Python,40,2023-01-10,68
+T0980,E605,Deep Learning Fundamentals,48,2026-11-09,88
+T0981,E605,Power BI Dashboards,24,2026-03-04,98
+T0982,E605,NLP in Practice,36,2025-04-18,69
+T0983,E606,Leadership Essentials,20,2025-09-28,80
+T0984,E607,Machine Learning with Python,40,2024-04-09,77
+T0985,E607,Statistics for Data Science,30,2026-07-30,62
+T0986,E608,Statistics for Data Science,30,2024-12-13,91
+T0987,E609,Power BI Dashboards,24,2024-10-19,80
+T0988,E609,Power BI Dashboards,24,2024-12-19,86
+T0989,E609,Data Storytelling,12,2024-12-03,83
+T0990,E611,Statistics for Data Science,30,2026-03-26,70
+T0991,E611,Advanced SQL,16,2025-12-19,72
+T0992,E611,Deep Learning Fundamentals,48,2026-10-26,80
+T0993,E611,NLP in Practice,36,2025-03-26,76
+T0994,E612,Machine Learning with Python,40,2026-04-13,82
+T0995,E612,Statistics for Data Science,30,2026-04-20,67
+T0996,E613,Cloud Data Engineering (AWS),32,2022-11-30,72
+T0997,E613,Deep Learning Fundamentals,48,2026-08-30,79
+T0998,E613,Leadership Essentials,20,2025-06-23,66
+T0999,E614,Cloud Data Engineering (AWS),32,2026-07-11,71
+T1000,E614,Advanced SQL,16,2026-01-19,100
+T1001,E614,Leadership Essentials,20,2026-11-24,75
+T1002,E615,Power BI Dashboards,24,2026-02-04,72
+T1003,E615,Advanced SQL,16,2026-02-09,66
+T1004,E616,Power BI Dashboards,24,2025-09-18,78
+T1005,E617,Statistics for Data Science,30,2026-02-22,65
+T1006,E617,Leadership Essentials,20,2026-11-19,77
+T1007,E619,Data Storytelling,12,2026-11-09,58
+T1008,E620,NLP in Practice,36,2026-03-16,85
+T1009,E620,Leadership Essentials,20,2026-06-24,80
+T1010,E620,Power BI Dashboards,24,2026-06-09,75
+T1011,E621,Cloud Data Engineering (AWS),32,2025-11-27,66
+T1012,E621,NLP in Practice,36,2025-02-24,79
+T1013,E622,Advanced SQL,16,2023-05-22,65
+T1014,E623,Machine Learning with Python,40,2025-12-20,80
+T1015,E624,Power BI Dashboards,24,2026-11-24,71
+T1016,E624,Cloud Data Engineering (AWS),32,2026-05-26,67
+T1017,E625,Power BI Dashboards,24,2026-07-03,93
+T1018,E626,Machine Learning with Python,40,2026-10-15,84
+T1019,E626,Leadership Essentials,20,2026-11-04,73
+T1020,E627,Statistics for Data Science,30,2026-06-06,78
+T1021,E627,Statistics for Data Science,30,2025-12-14,77
+T1022,E628,NLP in Practice,36,2025-05-12,70
+T1023,E629,Machine Learning with Python,40,2024-11-23,75
+T1024,E629,Cloud Data Engineering (AWS),32,2024-07-16,79
+T1025,E631,Machine Learning with Python,40,2026-11-20,67
+T1026,E631,Cloud Data Engineering (AWS),32,2026-01-15,85
+T1027,E633,Deep Learning Fundamentals,48,2025-08-19,92
+T1028,E634,Machine Learning with Python,40,2026-07-27,58
+T1029,E636,Deep Learning Fundamentals,48,2024-03-04,56
+T1030,E636,Cloud Data Engineering (AWS),32,2020-03-09,70
+T1031,E637,NLP in Practice,36,2026-08-26,87
+T1032,E637,Machine Learning with Python,40,2026-04-06,76
+T1033,E638,Statistics for Data Science,30,2025-06-24,78
+T1034,E639,Leadership Essentials,20,2026-04-20,58
+T1035,E640,Cloud Data Engineering (AWS),32,2026-01-26,75
+T1036,E640,NLP in Practice,36,2023-05-09,64
+T1037,E640,Statistics for Data Science,30,2024-03-27,81
+T1038,E640,Deep Learning Fundamentals,48,2025-06-18,86
+T1039,E641,NLP in Practice,36,2022-08-29,77
+T1040,E641,Statistics for Data Science,30,2026-10-30,67
+T1041,E642,Cloud Data Engineering (AWS),32,2026-04-30,86
+T1042,E642,Deep Learning Fundamentals,48,2026-05-07,91
+T1043,E642,Leadership Essentials,20,2026-01-12,74
+T1044,E642,Cloud Data Engineering (AWS),32,2026-07-05,84
+T1045,E643,Advanced SQL,16,2025-03-02,60
+T1046,E643,Deep Learning Fundamentals,48,2025-06-15,80
+T1047,E643,Cloud Data Engineering (AWS),32,2025-10-20,83
+T1048,E644,Power BI Dashboards,24,2026-09-02,100
+T1049,E644,Deep Learning Fundamentals,48,2026-09-22,80
+T1050,E645,Statistics for Data Science,30,2026-02-27,89
+T1051,E645,Deep Learning Fundamentals,48,2026-03-17,63
+T1052,E645,Machine Learning with Python,40,2026-02-21,72
+T1053,E646,Deep Learning Fundamentals,48,2026-03-04,92
+T1054,E647,Data Storytelling,12,2024-10-10,77
+T1055,E648,Machine Learning with Python,40,2025-08-01,63
+T1056,E648,Leadership Essentials,20,2026-02-25,73
+T1057,E649,Leadership Essentials,20,2024-08-12,69
+T1058,E650,Leadership Essentials,20,2022-04-11,72
+T1059,E653,Leadership Essentials,20,2026-04-12,87
+T1060,E654,Statistics for Data Science,30,2025-10-16,77
+T1061,E654,Statistics for Data Science,30,2024-02-28,79
+T1062,E654,Data Storytelling,12,2021-07-19,57
+T1063,E655,Data Storytelling,12,2026-02-05,88
+T1064,E655,NLP in Practice,36,2025-08-16,79
+T1065,E655,Leadership Essentials,20,2023-05-17,94
+T1066,E657,Advanced SQL,16,2025-12-14,78
+T1067,E657,Deep Learning Fundamentals,48,2023-11-14,65
+T1068,E657,Cloud Data Engineering (AWS),32,2026-07-22,82
+T1069,E657,Leadership Essentials,20,2023-06-02,86
+T1070,E659,Leadership Essentials,20,2026-04-05,93
+T1071,E660,Data Storytelling,12,2026-08-20,83
+T1072,E660,Deep Learning Fundamentals,48,2025-12-03,81
+T1073,E661,Leadership Essentials,20,2025-06-10,72
+T1074,E662,Data Storytelling,12,2026-02-03,88
+T1075,E662,Machine Learning with Python,40,2026-08-04,81
+T1076,E663,Machine Learning with Python,40,2026-05-15,77
+T1077,E664,Statistics for Data Science,30,2025-12-08,75
+T1078,E665,Machine Learning with Python,40,2026-02-22,98
+T1079,E665,Machine Learning with Python,40,2025-05-29,78
+T1080,E666,Deep Learning Fundamentals,48,2026-02-08,77
+T1081,E666,Statistics for Data Science,30,2025-11-02,88
+T1082,E666,Data Storytelling,12,2025-06-18,78
+T1083,E666,Machine Learning with Python,40,2025-12-04,96
+T1084,E667,Deep Learning Fundamentals,48,2025-03-15,73
+T1085,E667,NLP in Practice,36,2026-01-24,72
+T1086,E668,Cloud Data Engineering (AWS),32,2026-11-22,91
+T1087,E668,Cloud Data Engineering (AWS),32,2024-11-12,80
+T1088,E669,NLP in Practice,36,2026-10-21,78
+T1089,E671,Statistics for Data Science,30,2020-09-13,78
+T1090,E672,Statistics for Data Science,30,2025-02-02,73
+T1091,E672,Cloud Data Engineering (AWS),32,2026-01-28,90
+T1092,E672,Power BI Dashboards,24,2025-08-23,70
+T1093,E673,Leadership Essentials,20,2026-06-21,76
+T1094,E673,NLP in Practice,36,2026-05-22,87
+T1095,E674,Data Storytelling,12,2025-10-21,74
+T1096,E674,NLP in Practice,36,2024-06-06,86
+T1097,E674,Advanced SQL,16,2026-05-17,72
+T1098,E675,Data Storytelling,12,2026-01-07,75
+T1099,E675,Power BI Dashboards,24,2023-10-23,80
+T1100,E675,NLP in Practice,36,2023-08-22,89
+T1101,E675,Statistics for Data Science,30,2024-12-26,68
+T1102,E675,Data Storytelling,12,2025-01-12,97
+T1103,E676,Data Storytelling,12,2026-02-23,71
+T1104,E676,Data Storytelling,12,2026-01-06,76
+T1105,E677,Power BI Dashboards,24,2026-07-08,76
+T1106,E678,Data Storytelling,12,2026-01-14,87
+T1107,E678,Data Storytelling,12,2026-03-05,77
+T1108,E678,Statistics for Data Science,30,2026-05-20,59
+T1109,E678,Advanced SQL,16,2026-09-20,74
+T1110,E679,Data Storytelling,12,2025-12-07,96
+T1111,E680,Leadership Essentials,20,2026-07-06,74
+T1112,E681,Power BI Dashboards,24,2026-01-18,91
+T1113,E682,Leadership Essentials,20,2025-10-24,99
+T1114,E683,Advanced SQL,16,2026-08-20,82
+T1115,E683,Statistics for Data Science,30,2026-06-24,78
+T1116,E683,Deep Learning Fundamentals,48,2026-07-11,89
+T1117,E683,Power BI Dashboards,24,2026-03-02,70
+T1118,E683,Data Storytelling,12,2025-12-29,82
+T1119,E684,Power BI Dashboards,24,2024-05-27,96
+T1120,E684,Cloud Data Engineering (AWS),32,2025-03-27,77
+T1121,E685,NLP in Practice,36,2026-08-19,64
+T1122,E685,Cloud Data Engineering (AWS),32,2026-01-07,68
+T1123,E686,NLP in Practice,36,2025-04-09,88
+T1124,E686,Cloud Data Engineering (AWS),32,2026-06-10,64
+T1125,E687,NLP in Practice,36,2026-01-20,84
+T1126,E687,Advanced SQL,16,2026-04-15,69
+T1127,E687,Data Storytelling,12,2026-06-14,80
+T1128,E687,Data Storytelling,12,2026-02-03,75
+T1129,E688,Advanced SQL,16,2026-10-25,79
+T1130,E689,Advanced SQL,16,2026-06-23,62
+T1131,E690,Deep Learning Fundamentals,48,2021-12-28,95
+T1132,E690,NLP in Practice,36,2021-11-12,84
+T1133,E690,Leadership Essentials,20,2022-03-06,76
+T1134,E690,Deep Learning Fundamentals,48,2024-06-12,73
+T1135,E690,Deep Learning Fundamentals,48,2023-09-10,81
+T1136,E691,Leadership Essentials,20,2026-08-01,91
+T1137,E691,Advanced SQL,16,2026-01-26,90
+T1138,E692,Cloud Data Engineering (AWS),32,2024-04-21,77
+T1139,E692,Advanced SQL,16,2022-10-05,80
+T1140,E692,Data Storytelling,12,2025-08-02,75
+T1141,E694,Statistics for Data Science,30,2026-01-29,76
+T1142,E694,Power BI Dashboards,24,2026-06-02,79
+T1143,E694,Power BI Dashboards,24,2026-01-23,88
+T1144,E695,NLP in Practice,36,2026-01-08,71
+T1145,E695,Deep Learning Fundamentals,48,2026-06-06,80
+T1146,E696,Data Storytelling,12,2026-10-13,74
+T1147,E697,Cloud Data Engineering (AWS),32,2026-05-26,68
+T1148,E697,Statistics for Data Science,30,2025-12-14,81
+T1149,E698,Leadership Essentials,20,2026-02-11,100
+T1150,E698,NLP in Practice,36,2026-05-13,56
+T1151,E698,Leadership Essentials,20,2025-12-13,83
+T1152,E698,Power BI Dashboards,24,2026-04-03,85
+T1153,E699,Cloud Data Engineering (AWS),32,2024-03-04,75
+T1154,E699,Statistics for Data Science,30,2023-05-16,76
+T1155,E699,Data Storytelling,12,2024-10-23,68
+T1156,E699,Cloud Data Engineering (AWS),32,2026-08-04,81
+T1157,E700,Advanced SQL,16,2024-06-10,98
+T1158,E700,Leadership Essentials,20,2024-07-21,69
+T1159,E700,NLP in Practice,36,2025-02-08,68
+T1160,E700,Deep Learning Fundamentals,48,2024-11-27,69
+T1161,E700,NLP in Practice,36,2025-10-05,96

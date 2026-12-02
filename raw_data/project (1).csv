@@ -1,0 +1,61 @@
+PROJECT_ID,PROJECT_NAME,DOMAIN,START_DATE,CLOSURE_DATE,DEV_QTR,STATUS,ACTUAL_CLOSURE_DATE,CLIENT_NAME,BUDGET,ACTUAL_COST,REVENUE,CLIENT_SATISFACTION,PRIORITY,PROJECT_MANAGER_ID
+P101,Delivery Time Prediction - BlueCart,E-commerce,2022-09-07,2023-04-15,Q3,CANCELLED,NULL,BlueCart,488000,182000,0,NULL,Medium,E021
+P102,Credit Scoring - TrustLine Insurance,Finance,2025-06-08,2025-12-08,Q2,DONE,2025-12-29,TrustLine Insurance,151000,170000,222000,3.0,Low,E019
+P103,Fraud Detection - Meridian Capital,Finance,2022-11-03,2023-12-23,Q4,CANCELLED,NULL,Meridian Capital,883000,248000,0,NULL,High,E010
+P104,Credit Scoring - CapitalOne Hub,Finance,2023-04-07,2024-03-18,Q2,DONE,2024-03-11,CapitalOne Hub,443000,454000,606000,4.4,Medium,E011
+P105,Churn Prediction - ClickMart,E-commerce,2026-04-24,2026-10-21,Q2,DELAYED,NULL,ClickMart,1487000,1766000,960000,NULL,Medium,E005
+P106,Appointment No-Show Prediction - VitalCare Group,Healthcare,2026-01-09,2026-11-04,Q1,DELAYED,NULL,VitalCare Group,742000,967000,441000,NULL,Medium,E006
+P107,Patient Risk Scoring - Apex Health,Healthcare,2026-07-17,2027-08-26,Q3,WIP,NULL,Apex Health,517000,150000,139000,NULL,Low,E010
+P108,Defect Image Inspection - DriveWorks,Automotive,2023-02-24,2024-03-10,Q1,DONE,2024-03-23,DriveWorks,1083000,1281000,1341000,3.6,Medium,E010
+P109,Network Anomaly Detection - ConnectOne,Telecom,2022-10-09,2023-08-31,Q4,DONE,2023-09-01,ConnectOne,1149000,1248000,1656000,3.9,Medium,E014
+P110,Review Sentiment Mining - ClickMart,E-commerce,2022-12-11,2023-05-20,Q4,DONE,2023-05-09,ClickMart,207000,200000,311000,5.0,Low,E017
+P111,Store Footfall Analytics - GlobalMart,Retail,2026-01-16,2026-12-21,Q1,WIP,NULL,GlobalMart,1017000,398000,308000,NULL,Medium,E004
+P112,Tower Failure Prediction - NetWave Telecom,Telecom,2026-06-30,2027-08-11,Q2,WIP,NULL,NetWave Telecom,1245000,502000,466000,NULL,Medium,E012
+P113,Price Optimization - ShopEasy,Retail,2022-06-11,2022-12-06,Q2,DONE,2023-02-12,ShopEasy,353000,386000,466000,4.2,Medium,E021
+P114,Demand Forecasting - Retail Rocket,Retail,2026-02-14,2026-12-21,Q1,WIP,NULL,Retail Rocket,1419000,703000,659000,NULL,Low,E014
+P115,Appointment No-Show Prediction - CarePlus,Healthcare,2022-11-25,2023-08-18,Q4,DONE,2023-10-13,CarePlus,999000,1283000,1244000,3.4,High,E016
+P116,Readmission Forecasting - CarePlus,Healthcare,2025-05-18,2025-09-22,Q2,DONE,2025-11-16,CarePlus,690000,860000,835000,2.8,High,E013
+P117,Supply Chain Analytics - Velocity Motors,Automotive,2022-06-24,2023-02-16,Q2,CANCELLED,NULL,Velocity Motors,664000,398000,0,NULL,High,E007
+P118,Predictive Maintenance - AutoNova,Automotive,2024-08-07,2025-07-06,Q3,CANCELLED,NULL,AutoNova,789000,235000,0,NULL,High,E014
+P119,Review Sentiment Mining - ShopSphere,E-commerce,2026-09-25,2027-08-30,Q3,WIP,NULL,ShopSphere,232000,124000,61000,NULL,Medium,E017
+P120,Recommendation Engine - ClickMart,E-commerce,2022-07-20,2023-03-25,Q3,DONE,2023-03-20,ClickMart,949000,960000,1263000,4.0,High,E009
+P121,Demand Forecasting - UrbanMart,Retail,2023-04-23,2023-11-19,Q2,CANCELLED,NULL,UrbanMart,1253000,529000,0,NULL,Medium,E014
+P122,Inventory Optimization - GlobalMart,Retail,2026-08-28,2027-05-26,Q3,WIP,NULL,GlobalMart,395000,213000,135000,NULL,Medium,E015
+P123,Recommendation Engine - BlueCart,E-commerce,2026-01-30,2026-10-12,Q1,DELAYED,NULL,BlueCart,1251000,1462000,946000,NULL,High,E006
+P124,Predictive Maintenance - MotorTech,Automotive,2026-04-14,2026-10-31,Q2,DELAYED,NULL,MotorTech,1211000,1476000,947000,NULL,Medium,E021
+P125,Delivery Time Prediction - ShopSphere,E-commerce,2022-08-31,2023-10-09,Q3,DONE,2023-12-12,ShopSphere,1228000,1544000,1725000,3.3,Low,E020
+P126,Transaction Anomaly Detection - FinSecure Bank,Finance,2022-07-14,2023-05-03,Q3,CANCELLED,NULL,FinSecure Bank,1315000,289000,0,NULL,Medium,E020
+P127,Transaction Anomaly Detection - TrustLine Insurance,Finance,2026-03-22,2027-02-14,Q1,WIP,NULL,TrustLine Insurance,1467000,869000,450000,NULL,High,E006
+P128,Patient Risk Scoring - VitalCare Group,Healthcare,2025-02-09,2025-09-26,Q1,DONE,2025-09-26,VitalCare Group,1286000,1210000,1783000,4.7,Medium,E004
+P129,Claims Automation - CarePlus,Healthcare,2026-05-13,2027-04-11,Q2,WIP,NULL,CarePlus,1015000,529000,300000,NULL,High,E010
+P130,Medical Image Triage - VitalCare Group,Healthcare,2026-07-20,2027-04-24,Q3,WIP,NULL,VitalCare Group,1443000,838000,456000,NULL,Medium,E015
+P131,Inventory Optimization - Retail Rocket,Retail,2022-12-04,2023-04-05,Q4,DONE,2023-04-04,Retail Rocket,1372000,1401000,1964000,4.4,High,E004
+P132,Credit Scoring - Meridian Capital,Finance,2025-01-27,2025-08-01,Q1,DONE,2025-08-04,Meridian Capital,1200000,1382000,1638000,3.5,Medium,E006
+P133,Demand Forecasting - GlobalMart,Retail,2026-05-02,2027-05-12,Q2,WIP,NULL,GlobalMart,538000,324000,245000,NULL,Medium,E007
+P134,Store Footfall Analytics - UrbanMart,Retail,2024-03-18,2024-07-21,Q1,DONE,2024-08-08,UrbanMart,859000,1050000,1118000,3.6,Low,E008
+P135,Supply Chain Analytics - DriveWorks,Automotive,2025-12-13,2026-07-16,Q4,DELAYED,NULL,DriveWorks,1037000,1321000,601000,NULL,Medium,E007
+P136,Customer Churn Model - NetWave Telecom,Telecom,2026-09-25,2027-06-08,Q3,WIP,NULL,NetWave Telecom,824000,508000,397000,NULL,High,E018
+P137,Data Usage Forecasting - NetWave Telecom,Telecom,2022-05-15,2023-04-29,Q2,CANCELLED,NULL,NetWave Telecom,860000,343000,0,NULL,Medium,E004
+P138,Readmission Forecasting - VitalCare Group,Healthcare,2024-08-08,2025-03-25,Q3,DONE,2025-03-27,VitalCare Group,1266000,1611000,1660000,4.3,Medium,E013
+P139,Data Usage Forecasting - ConnectOne,Telecom,2026-01-25,2026-11-10,Q1,DELAYED,NULL,ConnectOne,1410000,1662000,1024000,NULL,High,E018
+P140,Customer 360 - BlueCart,E-commerce,2025-02-05,2025-06-26,Q1,DONE,2025-06-16,BlueCart,1332000,1252000,1904000,4.4,Medium,E006
+P141,Store Footfall Analytics - Retail Rocket,Retail,2023-04-17,2024-03-29,Q2,DONE,2024-03-18,Retail Rocket,1367000,1457000,1730000,3.9,Medium,E005
+P142,Market Basket Analysis - Retail Rocket,Retail,2024-08-03,2025-08-23,Q3,DONE,2025-08-23,Retail Rocket,1057000,1005000,1585000,4.1,Medium,E007
+P143,Patient Risk Scoring - MedCore,Healthcare,2024-08-31,2025-06-26,Q3,CANCELLED,NULL,MedCore,309000,93000,0,NULL,Medium,E010
+P144,Fraud Detection - CapitalOne Hub,Finance,2023-05-17,2023-11-29,Q2,DONE,2024-02-04,CapitalOne Hub,1436000,1689000,1898000,2.7,High,E013
+P145,Churn Prediction - BlueCart,E-commerce,2024-10-14,2025-04-17,Q4,DONE,2025-04-17,BlueCart,740000,687000,982000,4.4,Medium,E011
+P146,Review Sentiment Mining - BlueCart,E-commerce,2023-07-17,2024-07-13,Q3,DONE,2024-07-12,BlueCart,1160000,1072000,1468000,4.0,Low,E017
+P147,Delivery Time Prediction - ClickMart,E-commerce,2026-09-26,2027-11-01,Q3,WIP,NULL,ClickMart,713000,295000,396000,NULL,Medium,E002
+P148,Customer 360 - ShopSphere,E-commerce,2025-07-15,2026-07-09,Q3,DELAYED,NULL,ShopSphere,452000,524000,170000,NULL,High,E006
+P149,Readmission Forecasting - MedCore,Healthcare,2025-04-27,2026-05-18,Q2,DONE,2026-05-06,MedCore,1490000,1552000,2340000,4.6,Medium,E004
+P150,Medical Image Triage - CarePlus,Healthcare,2022-06-11,2023-01-01,Q2,DONE,2023-01-20,CarePlus,1101000,1400000,1641000,3.1,Low,E015
+P151,Price Optimization - Retail Rocket,Retail,2024-05-28,2025-05-22,Q2,DONE,2025-05-18,Retail Rocket,1132000,1164000,1544000,4.5,Medium,E015
+P152,Store Footfall Analytics - ShopEasy,Retail,2026-08-26,2027-05-07,Q3,WIP,NULL,ShopEasy,1140000,367000,655000,NULL,Medium,E016
+P153,Transaction Anomaly Detection - CapitalOne Hub,Finance,2025-01-24,2026-02-24,Q1,DONE,2026-02-19,CapitalOne Hub,506000,478000,738000,4.4,Medium,E016
+P154,Demand Forecasting - ShopEasy,Retail,2022-04-04,2022-12-02,Q2,DONE,2022-12-02,ShopEasy,171000,171000,268000,4.5,High,E014
+P155,Price Optimization - UrbanMart,Retail,2026-01-19,2027-03-02,Q1,WIP,NULL,UrbanMart,1330000,618000,545000,NULL,Low,E018
+P156,Support Chatbot (NLP) - ConnectOne,Telecom,2023-07-15,2024-06-11,Q3,DONE,2024-06-05,ConnectOne,729000,675000,1115000,4.0,High,E009
+P157,Market Basket Analysis - ShopEasy,Retail,2025-10-19,2026-10-06,Q4,DELAYED,NULL,ShopEasy,1258000,1485000,606000,NULL,Medium,E018
+P158,Inventory Optimization - ShopEasy,Retail,2022-10-13,2023-07-01,Q4,DONE,2023-06-29,ShopEasy,188000,190000,270000,5.0,Medium,E017
+P159,Route Optimization - Velocity Motors,Automotive,2023-08-11,2024-05-29,Q3,DONE,2024-05-17,Velocity Motors,428000,432000,569000,4.5,Medium,E016
+P160,Credit Scoring - FinSecure Bank,Finance,2026-04-21,2027-03-11,Q2,WIP,NULL,FinSecure Bank,157000,102000,54000,NULL,Medium,E018
