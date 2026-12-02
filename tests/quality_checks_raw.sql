@@ -2,108 +2,79 @@
 ===============================================================================
 Quality Checks
 ===============================================================================
-Script Purpose:
-    This script performs a comprehensive set of quality checks to ensure 
-    data consistency, accuracy, and standardization across the **Raw Layer**. 
-    These checks validate that the data loaded into the raw tables is 
-    clean, well-structured, and ready for further processing into the 
-    Processed Layer.
 
-Scope:
-    - Tables Covered:
-        • raw.emp_record_table
-        • raw.data_science_team
-        • raw.proj_table
+USE hr_performance;
 
-Key Checks Performed:
-    ✅ Duplicate or NULL primary keys
-    ✅ Unwanted leading/trailing spaces in string fields
-    ✅ Invalid or inconsistent categorical values
-    ✅ Negative or zero numerical values (salary, experience)
-    ✅ Invalid date orders (start_date > closure_date)
-    ✅ Data standardization and uniqueness across categorical columns
+-- 1. Row counts
+-- Expected: 700 / 60 / 679 / 1863 / 1535 / 1161
+SELECT 'employee' AS table_name, COUNT(*) AS total_rows FROM employee
+UNION ALL SELECT 'project', COUNT(*) FROM project
+UNION ALL SELECT 'data_science_team', COUNT(*) FROM data_science_team
+UNION ALL SELECT 'project_assignment', COUNT(*) FROM project_assignment
+UNION ALL SELECT 'performance_history', COUNT(*) FROM performance_history
+UNION ALL SELECT 'training', COUNT(*) FROM training;
 
-Usage Notes:
-    - Execute this script after data ingestion into the Raw Layer.
-    - Review and address any anomalies before proceeding to transformation 
-      and loading into the Processed Layer.
-    - Stored Procedure Naming Convention: sp_<action>_<entity>
-      Example: sp_insert_emp_record
+-- 2. Duplicate employee IDs
+-- Expected: no rows
+SELECT EMP_ID, COUNT(*) AS times_found
+FROM employee
+GROUP BY EMP_ID
+HAVING COUNT(*) > 1;
 
-===============================================================================
-*/
+-- 3. Empty (NULL) values in important employee columns
+-- Expected: all zeros except MANAGER_ID = 1 (the President)
+SELECT
+    SUM(SALARY IS NULL)      AS missing_salary,
+    SUM(EMP_RATING IS NULL)  AS missing_rating,
+    SUM(JOIN_DATE IS NULL)   AS missing_join_date,
+    SUM(MANAGER_ID IS NULL)  AS missing_manager
+FROM employee;
 
--- ====================================================================
--- Checking 'raw.emp_record_table'
--- ====================================================================
+-- 4. Empty values that ARE expected
+-- Exit date is empty only for Active staff, so Active should show 636 with no exit date
+SELECT EMP_STATUS,
+       COUNT(*)                   AS employees,
+       SUM(EXIT_DATE IS NULL)     AS no_exit_date
+FROM employee
+GROUP BY EMP_STATUS;
 
--- Check for NULLs or Duplicates in Primary Key
-SELECT emp_id, COUNT(*) 
-FROM raw.emp_record_table
-GROUP BY emp_id
-HAVING COUNT(*) > 1 OR emp_id IS NULL;
+-- 5. Ratings outside 1 to 5
+-- Expected: 0
+SELECT COUNT(*) AS bad_ratings
+FROM employee
+WHERE EMP_RATING NOT BETWEEN 1 AND 5;
 
--- Check for Unwanted Spaces
-SELECT first_name FROM raw.emp_record_table WHERE first_name != TRIM(first_name);
-SELECT last_name FROM raw.emp_record_table WHERE last_name != TRIM(last_name);
+-- 6. Exit date before join date
+-- Expected: 0
+SELECT COUNT(*) AS bad_dates
+FROM employee
+WHERE EXIT_DATE < JOIN_DATE;
 
--- Data Standardization & Consistency
-SELECT DISTINCT gender FROM raw.emp_record_table;
-SELECT DISTINCT role FROM raw.emp_record_table;
-SELECT DISTINCT dept FROM raw.emp_record_table;
-SELECT DISTINCT country FROM raw.emp_record_table;
-SELECT DISTINCT continent FROM raw.emp_record_table;
-SELECT DISTINCT emp_rating FROM raw.emp_record_table;
+-- 7. Employees whose manager does not exist
+-- Expected: 0
+SELECT COUNT(*) AS missing_managers
+FROM employee e
+LEFT JOIN employee m ON e.MANAGER_ID = m.EMP_ID
+WHERE e.MANAGER_ID IS NOT NULL AND m.EMP_ID IS NULL;
 
--- Check for Negative or Zero Values
-SELECT salary FROM raw.emp_record_table WHERE salary <= 0;
-SELECT exp FROM raw.emp_record_table WHERE exp < 0;
+-- 8. Assignments pointing to a project that does not exist
+-- Expected: 0
+SELECT COUNT(*) AS orphan_assignments
+FROM project_assignment a
+LEFT JOIN project p ON a.PROJECT_ID = p.PROJECT_ID
+WHERE p.PROJECT_ID IS NULL;
 
--- ====================================================================
--- Checking 'raw.data_science_team'
--- ====================================================================
+-- 9. Employees with more than 120% allocation on current projects
+-- Expected: no rows (a few people above 100% are normal, above 120% is not)
+SELECT EMP_ID, SUM(ALLOCATION_PCT) AS current_allocation
+FROM project_assignment
+WHERE END_DATE >= '2026-11-26'
+GROUP BY EMP_ID
+HAVING SUM(ALLOCATION_PCT) > 120;
 
--- Check for NULLs or Duplicates in Primary Key
-SELECT emp_id, COUNT(*) 
-FROM raw.data_science_team
-GROUP BY emp_id
-HAVING COUNT(*) > 1 OR emp_id IS NULL;
+-- 10. Quick profile of the main columns
+SELECT DEPT, COUNT(*) AS employees, ROUND(AVG(SALARY)) AS avg_salary, ROUND(AVG(EMP_RATING), 2) AS avg_rating
+FROM employee
+GROUP BY DEPT
+ORDER BY employees DESC;
 
--- Check for Unwanted Spaces
-SELECT first_name FROM raw.data_science_team WHERE first_name != TRIM(first_name);
-SELECT last_name FROM raw.data_science_team WHERE last_name != TRIM(last_name);
-
--- Data Standardization & Consistency
-SELECT DISTINCT gender FROM raw.data_science_team;
-SELECT DISTINCT role FROM raw.data_science_team;
-SELECT DISTINCT dept FROM raw.data_science_team;
-SELECT DISTINCT country FROM raw.data_science_team;
-SELECT DISTINCT continent FROM raw.data_science_team;
-
--- Check for Negative Experience
-SELECT exp FROM raw.data_science_team WHERE exp < 0;
-
--- ====================================================================
--- Checking 'raw.proj_table'
--- ====================================================================
-
--- Check for NULLs or Duplicates in Primary Key
-SELECT project_id, COUNT(*) 
-FROM raw.proj_table
-GROUP BY project_id
-HAVING COUNT(*) > 1 OR project_id IS NULL;
-
--- Check for Invalid Date Orders (Start Date > End Date)
-SELECT project_id, start_date, closure_date
-FROM raw.proj_table
-WHERE closure_date < start_date;
-
--- Data Standardization & Consistency
-SELECT DISTINCT dev_qtr FROM raw.proj_table;
-SELECT DISTINCT status FROM raw.proj_table;
-SELECT DISTINCT domain FROM raw.proj_table;
-SELECT DISTINCT proj_name FROM raw.proj_table;
-
-===============================================================================
--- End of Raw Layer Data Quality Checks
-=================================================================
